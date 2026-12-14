@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head> 
+  <title>How to Embed a Video</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <div class="top-box">
+    <h1>How to Embed a YouTube Video by Karen C</h1>
+    <p>This guide shows how to take a video from YouTube and put it on a webpage.</p>
+  </div>
+
+  <div class="step-box">
+    <h2>Step 1: Click Share</h2>
+    <p>Go to the YouTube video you want to use and click the Share button under the video.</p>
+    <img src="IMG_2762.jpeg" alt="Share button under video">
+  </div>
+
+  <div class="step-box">
+    <h2>Step 2: Click Embed</h2>
+    <p>When the Share menu opens up, click the Embed button with the brackets.</p>
+    <img src="IMG_2761.jpeg" alt="Embed option in Share menu">
+</div>
+
+  <div class="step-box">
+    <h2>Step 3: Find the Code</h2>
+    <p>A new window will pop up with a preview of the video and the HTML code.</p>
+    <img src="IMG_2760.jpeg" alt="YouTube embed code window">
+  </div>
+
+  <div class="step-box">
+    <h2>Step 4: Copy and Paste the Code</h2>
+     <p>Click the Copy button on the bottom right, then paste that code inside the body tag of your HTML file.</p>
+    <img src="IMG_2759.jpeg" alt="Copy button clicked">
+  </div>
+
+  <div class="video-box">
+    <h2>Example Video</h2>
+    <p>Here is my embedded cookie video working on the page :) :</p>
+    <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+</body>
+</html>
